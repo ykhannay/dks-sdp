@@ -78,3 +78,7 @@ not suitable.
 - `eta` is supplied manually because the paper derives it from model-specific
   parameters that a generic planted-clique instance does not provide.
 - The code assumes a simple undirected graph with non-negative edge weights.
+
+## Use of AI Tools
+
+OpenAI Codex was used extensively during the development of this project, including for implementation, debugging, refactoring, and documentation. The author reviewed and validated the generated code, made design and implementation decisions, and is responsible for the final contents of the repository.
